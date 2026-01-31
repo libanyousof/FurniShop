@@ -1,0 +1,184 @@
+.hero {
+  width: 100%;
+  height: 70vh;
+  background-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url(./about_us/pexels-vecislavas-popa-1571467.jpg);
+  background-size: cover;
+  background-position: center;
+}
+nav {
+  height: 10vh;
+  margin-top: -1%;
+}
+.hero nav ul li a.home {
+  font-weight: 300;
+}
+.hero-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hero-txt p {
+  line-height: 30px;
+}
+
+/* Our Team */
+.our-team {
+  width: 100%;
+  height: auto;
+  padding: 3% 5%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 90px;
+  margin-top: 6%;
+}
+.team-img {
+  width: auto;
+  height: auto;
+  position: relative;
+}
+.team-img .box1 {
+  width: 26rem;
+  height: 25rem;
+  background-color: #f7f7f7;
+  border-radius: 10px;
+}
+.team-img .box2 {
+  width: 25.7rem;
+  height: 25rem;
+  /* background-color: #045224; */
+  background-image: url(./about_us/beazy-XggVb8YySUM-unsplash.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  top: -3%;
+  left: -4%;
+  border-radius: 10px;
+}
+.team-txt {
+  width: 29rem;
+  height: 25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.team-txt h1 {
+  font-size: 40px;
+  margin-top: -3.5%;
+}
+.team-txt p {
+  font-size: 19px;
+}
+.explore {
+  padding: 12px 20px;
+  outline: none;
+  border: 1px solid rgba(0, 0, 0, 0.674);
+  background-color: rgb(255, 255, 255);
+  font-size: 17px;
+  font-weight: 400;
+  margin-top: 7%;
+}
+.explore:hover {
+  background-color: black;
+  color: #ffff;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* What we do */
+.what-we-do {
+  width: 100%;
+  height: auto;
+  background-color: #f7f7f7;
+  padding: 4% 0%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.what-we-do h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+.cards {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto auto auto;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 4%;
+}
+.card {
+  width: 350px;
+  height: 200px;
+  background-color: #ffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.03);
+}
+.card-btn {
+  margin-top: 2%;
+}
+.card .icon {
+  width: 45px;
+  height: 45px;
+  /* background-color: #286f6c; */
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon1 img, .icon2 img, .icon3 img, .icon4 img, .icon5 img, .icon6 img{
+  width: 45px;
+  height: 45px;
+}
+span.title {
+  font-size: 20px;
+  font-weight: 500;
+}
+span.discription {
+  font-size: 15px;
+  font-weight: 400;
+  padding: 0% 23%;
+  text-align: center;
+}
+
+/* video */
+.video-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #ffff;
+  margin-top: 5%;
+}
+
+video {
+  width: 93%;
+  height: 97vh;
+  object-fit: cover;
+}
+
+/* subscribe */
+.subscribe{
+    margin-top: 3%;
+}

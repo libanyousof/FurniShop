@@ -1,0 +1,124 @@
+.hero {
+  height: auto;
+  background-image: none;
+  background-color: #fff;
+}
+nav {
+  width: 100%;
+  height: 12vh;
+  background-color: #fff;
+  color: #23262f;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo h1 {
+  color: #23262f;
+}
+nav ul.ul li a {
+  color: #23262f;
+}
+.contact {
+  width: 100%;
+  height: 110vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact .container {
+  width: 85%;
+  height: 95vh;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+.contact-info {
+  width: 27rem;
+  height: 100%;
+  background-color: #23262f;
+  background-image: url(./contact/Group\ 1000001785.png);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 3% 0%;
+  padding-left: 5%;
+}
+.contact-info h1 {
+  font-size: 30px;
+}
+.contact-info p {
+  font-size: 17px;
+  font-weight: 300;
+}
+.contact-info ul {
+    width: 100%;
+    margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20%;
+}
+.contact-info ul li{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}
+.contact-info li span {
+  font-size: 17px;
+  font-weight: 300;
+}
+.contact-info li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 300;
+  }
+.f-icons{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.filling-info{
+    width: 35rem;
+    height: 100%;
+   display: flex;
+   flex-direction: column;
+}
+.container {
+    width: 60%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    position: absolute;
+}
+
+.form-control {
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #555;
+}
+
+.form-select {
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #555;
+}
+
+.btn-primary {
+    border-radius: 0;
+    background-color: #23262f;
+    border: none;
+}
+.g-3{
+    margin-top: 3%;
+}
+label{
+    color: #23262f;
+}
+#inputAddress{
+    width: 50%;
+}
